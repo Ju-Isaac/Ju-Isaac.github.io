@@ -1,0 +1,317 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+KR:wght@400;700;800&display=swap" rel="stylesheet">
+<style>
+@media screen{
+ body{background:#D9DCE0;padding:72px 0 40px}
+ .page{margin:0 auto 24px;box-shadow:0 6px 24px rgba(0,0,0,.18)}
+ .topbar{position:fixed;top:0;left:0;right:0;z-index:9;background:#1E2124;color:#fff;display:flex;justify-content:space-between;align-items:center;padding:12px 24px;font-size:14px}
+ .topbar a{background:#2A7D57;color:#fff;text-decoration:none;font-weight:700;padding:8px 16px;border-radius:8px}
+ @media (max-width:820px){body{zoom:.45}.topbar{zoom:2.2}}
+}
+@media print{.topbar{display:none}}
+</style>
+<title>주이삭 | 포트폴리오 (롯데백화점 · 국회 대관)</title>
+<style>
+@page { size: A4; margin: 0; }
+:root{
+  --bg:#1E2124; --card:#26292C; --line:#3B3E42; --green:#2A7D57; --mint:#6CC69B;
+  --ink:#1C1E21; --sub:#4F545A; --mute:#8A9097; --soft:#F6F7F8; --tint:#EAF4EF; --rule:#E3E5E8;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{font-family:"Pretendard","Inter","Noto Sans KR",sans-serif;color:var(--ink);-webkit-print-color-adjust:exact;print-color-adjust:exact;font-feature-settings:"tnum" 0;}
+.page{width:210mm;height:297mm;position:relative;overflow:hidden;page-break-after:always;padding:15mm 18mm 0 18mm;background:#fff}
+.page:last-child{page-break-after:auto}
+.foot{position:absolute;left:18mm;right:18mm;bottom:9mm;display:flex;justify-content:space-between;font-size:7.5pt;color:var(--mute)}
+.kicker{font-size:7.5pt;font-weight:700;letter-spacing:.22em;color:var(--green);display:flex;align-items:center;gap:6px}
+.kicker:before{content:"";width:5px;height:5px;border-radius:50%;background:currentColor}
+h2.title{font-size:20pt;font-weight:800;letter-spacing:-.02em;margin:8px 0 6px}
+.lead{font-size:9pt;color:var(--sub);line-height:1.6}
+
+/* ---------- cover ---------- */
+.cover{background:var(--bg);color:#fff;padding-top:24mm}
+.cover .kicker{color:#fff;letter-spacing:.2em}
+.cover .name{color:var(--mint);font-size:17pt;font-weight:700;margin-top:17mm}
+.cover h1{font-size:28pt;line-height:1.28;font-weight:800;letter-spacing:-.025em;margin-top:8mm}
+.cover h1 .g{color:#B9BDC3}
+.cover .photo{position:absolute;right:18mm;top:42mm;width:48mm;height:48mm;border-radius:50%;border:5px solid #44484C;background:url(photo.png) center/cover}
+.cover .intro{font-size:10pt;line-height:1.75;color:#D5D8DC;margin-top:10mm;width:132mm}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid #4E5155;margin-top:13mm}
+.stat{padding:9px 0 0 12px;border-left:1px solid #4E5155;min-height:23mm}
+.stat:first-child{border-left:0;padding-left:0}
+.stat b{font-size:23pt;font-weight:800;letter-spacing:-.02em}
+.stat b small{font-size:10pt;font-weight:600;margin-left:2px}
+.stat p{font-size:7.5pt;color:#C3C7CC;line-height:1.5;margin-top:5px}
+.sec-label{font-size:8pt;font-weight:700;color:#D5D8DC;margin:8mm 0 3.2mm;letter-spacing:.06em}
+.cases{display:grid;grid-template-columns:1fr 1fr;gap:3.2mm 8mm}
+.case{background:var(--card);border:1px solid #44484C;border-radius:9px;padding:3.4mm 4.5mm;display:flex;gap:4.5mm}
+.case .y{color:var(--mint);font-weight:700;font-size:9pt;width:9mm;flex:none;padding-top:1px}
+.case h4{font-size:9.5pt;font-weight:700}
+.case p{font-size:7.6pt;color:#C3C7CC;margin-top:4px;line-height:1.45}
+.cover hr{border:0;border-top:1px solid #4E5155;margin:9mm 0 8mm}
+.cta{display:flex;gap:4mm}
+.btn{display:inline-block;padding:3.6mm 6mm;border-radius:8px;font-weight:700;font-size:9.2pt;text-decoration:none}
+.btn.g{background:var(--green);color:#fff}.btn.w{background:#fff;color:var(--ink)}
+.contact{margin-top:6mm;display:grid;grid-template-columns:20mm 1fr;row-gap:2.6mm;font-size:8.6pt}
+.contact dt{color:#B9BDC3}.contact dd{color:#fff}
+.contact a{color:#fff;text-decoration:underline;text-underline-offset:3px}
+.contact.big{margin-top:0;grid-template-columns:24mm 1fr;row-gap:3.4mm;font-size:10pt}
+.qr{position:absolute;right:18mm;bottom:21mm;text-align:center}
+.qr div{width:34mm;height:34mm;background:#fff;border-radius:6px;padding:3.5mm}
+.qr img{width:100%;height:100%;display:block}
+.qr span{font-size:6.8pt;color:#C3C7CC;display:block;margin-top:2.5mm}
+
+/* ---------- case block ---------- */
+.block{border:1px solid var(--rule);border-radius:10px;overflow:hidden;margin-top:6mm}
+.bhead{background:var(--bg);color:#fff;padding:4.6mm 6mm;display:flex;justify-content:space-between;gap:6mm;align-items:center}
+.bhead .k{font-size:6.8pt;letter-spacing:.2em;font-weight:700;color:#D5D8DC}
+.bhead h3{font-size:13.5pt;font-weight:800;margin-top:3px;letter-spacing:-.01em}
+.bhead .s{font-size:7.6pt;color:#C3C7CC;margin-top:3px}
+.bhead .q{border-left:3px solid var(--mint);padding-left:4mm;max-width:76mm}
+.bhead .q b{font-size:11pt;font-weight:700;line-height:1.45;display:block}
+.bhead .q b.num{font-size:19pt;font-weight:800;color:#fff}
+.bhead .q span{font-size:7pt;color:#9DA2A8;display:block;margin-top:3px}
+.bbody{padding:4.6mm 6mm 5mm}
+.flow{display:flex;gap:2mm;flex-wrap:wrap;margin-bottom:3.5mm}
+.flow span{background:var(--soft);border:1px solid #ECEEF0;border-radius:5px;font-size:7.2pt;padding:1.4mm 2.6mm;color:var(--sub);font-weight:500}
+.flow span+span:before{content:"→ ";color:var(--mute)}
+.sjr{display:grid;grid-template-columns:16mm 1fr;row-gap:2.4mm;font-size:8.8pt;line-height:1.62;padding-bottom:3mm;border-bottom:1px solid var(--rule)}
+.sjr dt{color:var(--sub)}
+.notes{padding-top:3mm;font-size:8.5pt;line-height:1.65;color:#33373B}
+.notes p{margin-bottom:1.4mm}
+.notes b{color:var(--ink);font-weight:700;margin-right:3px}
+.src{display:flex;gap:2mm;align-items:center;font-size:7.4pt;color:var(--sub);margin-top:2mm}
+.src a{border:1px solid #D7EBE0;color:var(--green);font-weight:700;border-radius:5px;padding:1mm 2.4mm;text-decoration:none}
+.callout{background:var(--tint);border-radius:6px;padding:2.8mm 4mm;margin-top:3mm;font-size:8.5pt;line-height:1.5}
+.callout b{color:var(--green);font-weight:700;margin-right:4px}
+
+/* ---------- why page ---------- */
+.why{border:1px solid var(--rule);border-radius:10px;padding:3mm 6mm;margin-top:2.6mm;display:flex;gap:7mm}
+.why .n{color:var(--green);font-weight:800;font-size:10pt;padding-top:1px}
+.why h4{font-size:10.5pt;font-weight:800;margin-bottom:1.2mm}
+.why p{font-size:8.1pt;line-height:1.58;color:#33373B}
+h3.sub{font-size:11pt;font-weight:800;margin:5.5mm 0 2mm}
+.skills{display:grid;grid-template-columns:1fr 1fr;column-gap:8mm}
+.skill{display:grid;grid-template-columns:30mm 1fr;padding:1.6mm 0;border-top:1px solid var(--rule);font-size:8pt;line-height:1.5}
+.skill dt{font-weight:700}.skill dd{color:#33373B}
+.tl{font-size:8pt}
+.tl div{display:grid;grid-template-columns:31mm 1fr;padding:1.35mm 0;border-top:1px solid var(--rule);line-height:1.5}
+.tl div span:first-child{color:var(--sub)}
+.tl b{font-weight:700;margin-right:4px}
+.fine{font-size:7.2pt;color:var(--mute);margin-top:2mm;line-height:1.5}
+
+/* ---------- detail pages ---------- */
+.job{border-top:1px solid var(--rule);padding:3.8mm 0 3.4mm;display:grid;grid-template-columns:31mm 1fr;column-gap:4mm}
+.job:first-of-type{border-top:2px solid var(--ink)}
+.job .when{font-size:7.8pt;color:var(--sub);line-height:1.5}
+.job .when b{display:block;color:var(--ink);font-size:8.6pt;font-weight:700;margin-bottom:1px}
+.job h4{font-size:10pt;font-weight:800}
+.job h4 span{font-weight:500;color:var(--sub);font-size:8.4pt;margin-left:4px}
+.job ul{list-style:none;margin-top:1.8mm}
+.job li{font-size:8.5pt;line-height:1.62;color:#33373B;padding-left:3.2mm;position:relative;margin-bottom:.8mm}
+.job li:before{content:"";position:absolute;left:0;top:.72em;width:3px;height:3px;border-radius:50%;background:var(--green)}
+.job li b{color:var(--ink);font-weight:700}
+.tag{display:inline-block;font-size:6.8pt;font-weight:700;color:var(--green);background:var(--tint);border-radius:4px;padding:.4mm 1.8mm;margin-left:4px;vertical-align:2px}
+.refs{display:grid;grid-template-columns:24mm 1fr;row-gap:2.4mm;font-size:8pt;line-height:1.5;border-top:2px solid var(--ink);padding-top:3mm}
+.refs dt{font-weight:700}.refs dd{color:#33373B}
+.refs dd a{color:var(--green);text-decoration:none;font-size:7.4pt}
+.steps{margin-top:5mm;border-top:2px solid var(--ink)}
+.st{display:grid;grid-template-columns:31mm 1fr;column-gap:4mm;border-bottom:1px solid var(--rule);padding:4.6mm 0}
+.st .when{font-size:7.8pt;color:var(--sub);line-height:1.5}
+.st .when b{display:block;color:var(--green);font-size:9pt;font-weight:800;margin-bottom:1px}
+.st h4{font-size:10pt;font-weight:800;margin-bottom:1mm}
+.st p{font-size:8.5pt;line-height:1.62;color:#33373B}
+.pull{background:var(--bg);color:#fff;border-radius:10px;padding:6mm 7mm;margin-top:8mm;border-left:4px solid var(--mint)}
+.pull p{font-size:10.5pt;font-weight:700;line-height:1.6}
+.pull span{display:block;font-size:8pt;color:#C3C7CC;margin-top:2mm}
+p.body{font-size:8.8pt;line-height:1.68;color:#33373B}
+.chips{display:grid;grid-template-columns:repeat(4,1fr);gap:3mm}
+.chips span{background:var(--tint);border-radius:7px;padding:3mm;font-size:7.8pt;color:#33373B;line-height:1.4}
+.chips b{display:block;color:var(--green);font-size:10pt;font-weight:800;margin-bottom:1mm}
+.why{padding:3.6mm 6mm;margin-top:3mm}
+.why p{font-size:8.5pt;line-height:1.62}
+.tl{font-size:8.5pt}
+.page h3.sub{margin-top:8mm}
+.page:last-child h3.sub{margin-top:6mm}
+.issues{display:grid;grid-template-columns:1fr 1fr;gap:3mm}
+.issue{background:var(--soft);border:1px solid #ECEEF0;border-radius:8px;padding:3.4mm 4mm}
+.issue .k{font-size:6.8pt;font-weight:700;letter-spacing:.14em;color:var(--green)}
+.issue h4{font-size:9.4pt;font-weight:800;margin:1.2mm 0}
+.issue p{font-size:7.9pt;line-height:1.55;color:#33373B}
+</style></head><body>
+<div class="topbar"><span>주이삭 · 포트폴리오 (롯데백화점 · 국회 대관)</span><a href="ju-isaac-portfolio-lotte.pdf" download>PDF 내려받기</a></div>
+<!-- PAGE 1 COVER -->
+<section class="page cover">
+  <div class="kicker">PORTFOLIO · GOVERNMENT RELATIONS · NATIONAL ASSEMBLY · FAIR TRADE</div>
+  <div class="name">주이삭</div>
+  <h1>국회가 묻는 것을 읽고,<br><span class="g">회사의 근거를 준비하는</span><br>국회 대관 담당자</h1>
+  <div class="photo"></div>
+  <p class="intro">2015년 국회의원실의 국정감사 지원으로 일을 시작해 정당 중앙당과 지방의회를 거쳤습니다. 질의를 준비하는 자리, 자료를 요구하는 자리, 제출된 답변을 검토하는 자리에서 모두 일했습니다. 이 경험을 롯데백화점과 국회 사이를 잇는 데 쓰겠습니다.</p>
+
+  <div class="stats">
+    <div class="stat"><b>10<small>년+</small></b><p>국회 · 정당 · 지방의회<br>(2015–2026)</p></div>
+    <div class="stat"><b>46<small>건</small></b><p>조례 대표발의<br>그중 42건 가결</p></div>
+    <div class="stat"><b>8<small>년</small></b><p>예산 · 결산 심의<br>행정사무감사</p></div>
+    <div class="stat"><b>2<small>급</small></b><p>사회조사분석사 ·<br>설문 · 통계 분석</p></div>
+  </div>
+
+  <div class="sec-label">이 문서에 담은 실제 사례</div>
+  <div class="cases">
+    <div class="case"><span class="y">2015</span><div><h4>국정감사 질의의 근거 정리</h4><p>교사 설문 전체 응답을 코딩·분석해 질의서 초안 뒷받침</p></div></div>
+    <div class="case"><span class="y">2022</span><div><h4>상권 현안 자료 요구와 질의</h4><p>상가 임대차 상생협약, 온누리상품권 적용 범위 점검</p></div></div>
+    <div class="case"><span class="y">2026</span><div><h4>상위법 개정에 맞춘 조례 정비</h4><p>정보화 기본조례 전부개정, 상임위 제안설명, 원안가결</p></div></div>
+    <div class="case"><span class="y">예산</span><div><h4>누락 예산을 찾아 담당 부서와 협의</h4><p>근거와 적정 규모를 협의해 계수조정에 반영</p></div></div>
+  </div>
+
+  <hr>
+  <dl class="contact big">
+    <dt>연락처</dt><dd>010-3230-4504</dd>
+    <dt>이메일</dt><dd>isaactic.lab@gmail.com</dd>
+    <dt>지원 분야</dt><dd>롯데백화점 공정거래팀 · 국회 대관</dd>
+    <dt>자격</dt><dd>사회조사분석사 2급 · 사무자동화산업기사 · 소방안전관리자 2급</dd>
+  </dl>
+</section>
+
+<!-- PAGE 2 ABOUT -->
+<section class="page">
+  <div class="kicker">ABOUT · 일해 온 길</div>
+  <h2 class="title">질문하던 자리에서, 이제 답을 준비하는 자리로</h2>
+  <p class="lead">국회 국정감사 지원 인력 공개채용 공고에 지원하면서 첫 직장생활을 시작했습니다. 이후 10여 년간 국회와 정당, 지방의회에서 정책과 제도를 만들고 점검하는 일을 했습니다. 이제는 그 과정에서 만났던 기업의 입장에서 일하려 합니다.</p>
+
+  <div class="steps">
+    <div class="st"><div class="when"><b>2015 – 2016</b>국회</div><div><h4>질의의 근거를 만들었습니다</h4><p>국회의원실 입법보조원으로 국정감사 질의서 초안을 쓰고, 교사 설문 응답을 하나하나 코딩해 통계 프로그램으로 분석했습니다. 보좌진의 질의를 뒷받침할 근거를 만드는 일이었습니다.</p></div></div>
+    <div class="st"><div class="when"><b>2016 – 2018</b>정당 중앙당</div><div><h4>현안이 기사가 되는 과정을 익혔습니다</h4><p>중앙당 공보실 간사로 회의 발언을 정리해 기자단에 배포하는 일부터 2017년 대통령선거의 전국 기자단 운영까지 맡았습니다.</p></div></div>
+    <div class="st"><div class="when"><b>2018 – 2026</b>서대문구의회</div><div><h4>직접 자료를 요구하고 답변을 검토했습니다</h4><p>8년간 매년 예산안과 결산안을 심의하고 행정사무감사를 진행했습니다. 자료를 요구하고, 질의서를 쓰고, 담당 공무원과 대안을 협의했습니다. 제안한 사업의 필요성을 설득하러 담당 부서를 찾아가기도 했고, 집행기관 사업의 문제점을 찾아내기도 했습니다.</p></div></div>
+    <div class="st"><div class="when"><b>2026 – 현재</b>(재)개혁연구원</div><div><h4>조사와 예산 관리를 맡고 있습니다</h4><p>여론조사 문항을 설계하고 결과를 분석해 보도자료 초안으로 정리합니다. 2026년 11월부터는 「정치자금법」에 따른 회계책임자로 연구원의 예산 집행과 수입·지출을 관리합니다.</p></div></div>
+  </div>
+
+  <div class="pull">
+    <p>의원과 보좌진이 어떤 사안에 관심을 갖고, 어떤 자료를 요구하며, 무엇을 근거로 문제를 제기하는지 국회와 정당, 지방의회의 여러 자리에서 직접 겪었습니다.</p>
+    <span>질의를 준비하는 쪽과 받는 쪽을 모두 아는 것이 제가 가진 가장 큰 자산입니다.</span>
+  </div>
+
+  <h3 class="sub">왜 롯데백화점인가</h3>
+  <p class="body">입법과 규제가 실제 기업의 경영과 영업 현장에 어떤 영향을 미치는지 배우고, 기업이 처한 현실과 어려움을 국회에 정확하게 전달하고 싶습니다. 전국의 수많은 협력사와 입점업체, 소비자와 접점을 가진 롯데백화점은 제 경험을 폭넓게 쓰면서도 새로 배울 것이 많은 곳입니다.</p>
+
+  <h3 class="sub">지금도 가장 익숙한 일</h3>
+  <div class="chips"><span><b>자료</b>직접 찾고 분석하기</span><span><b>사람</b>담당자를 만나 확인하기</span><span><b>글</b>질의서·답변·보고서 쓰기</span><span><b>조율</b>서로 다른 입장 맞추기</span></div>
+  <div class="foot"><span>주이삭 · 국회 대관</span><span>2 / 5</span></div>
+</section>
+
+<!-- PAGE 3 CASES 1-2 -->
+<section class="page">
+  <div class="kicker">CASES 1 – 2 · 국회와 의회의 질의</div>
+  <h2 class="title">질의는 어떤 자료에서 시작되는가</h2>
+  <p class="lead">국회의원실에서는 국정감사 질의를 준비했고, 지방의회에서는 직접 자료를 요구하고 제출된 답변을 검토했습니다. 질의가 어떤 근거에서 출발하는지 알면, 받는 쪽이 무엇을 준비해야 하는지도 보입니다.</p>
+
+  <div class="block">
+    <div class="bhead">
+      <div><div class="k">NATIONAL AUDIT SUPPORT · 2015</div><h3>국정감사 질의 초안의 근거를 정리했습니다</h3><div class="s">국회의원실 입법보조원 · 사학비리 관련 국정감사</div></div>
+      <div class="q"><b>설문 전체 응답을<br>직접 코딩 · SPSS 분석</b><span>통계적으로 유의한 결과만 정책보좌관에게 전달</span></div>
+    </div>
+    <div class="bbody">
+      <div class="flow"><span>현장 문제 확인</span><span>설문 응답 코딩</span><span>통계 분석</span><span>질의서 초안</span></div>
+      <dl class="sjr">
+        <dt>맡은 일</dt><dd>사학비리 관련 국정감사 질의서 초안을 작성했습니다.</dd>
+        <dt>분석</dt><dd>시민단체와 함께 진행한 교사 설문의 전체 응답을 직접 코딩해 SPSS로 분석하고, 통계적으로 유의한 결과를 추려 정책보좌관에게 전달했습니다.</dd>
+        <dt>기준</dt><dd>현장에서 제기된 문제를 질의로 옮기려면 어떤 자료가 필요하고, 그 자료로 어디까지 설명할 수 있는지 살폈습니다.</dd>
+      </dl>
+      <div class="notes"><p><b>예산안 질의</b>정부부처·공공기관의 정책·사업 자료를 조사해 예산안 질의 준비를 지원했습니다.</p></div>
+      <div class="callout"><b>롯데백화점에서는</b>의원실이 어떤 자료로 질의를 만드는지 알기에, 질의 방향을 미리 가늠하고 사실관계 자료를 준비하는 일</div>
+    </div>
+  </div>
+
+  <div class="block">
+    <div class="bhead">
+      <div><div class="k">COMMERCIAL DISTRICT · 2022 / 2025</div><h3>상권 현안을 자료 요구와 질의로 구체화했습니다</h3><div class="s">서대문구의회 · 행정사무감사(2022) · 예산결산특별위원회(2025)</div></div>
+      <div class="q"><b>“협약이 실제로<br>얼마나 체결됐는가”</b><span>담당 부서가 확인하고 답할 수 있는 질문</span></div>
+    </div>
+    <div class="bbody">
+      <div class="flow"><span>현안 파악</span><span>자료 요구</span><span>답변 검토</span><span>확인 요청</span></div>
+      <dl class="sjr">
+        <dt>2022</dt><dd>행정사무감사에서 관내 상가건물 임대차 상생협약 체결 현황을 요구했습니다.</dd>
+        <dt>2025</dt><dd>예산결산특별위원회에서 온누리상품권 사용 범위를 시장과 상점가 밖으로 넓힐 수 있는지 담당 부서에 확인을 요청했습니다.</dd>
+        <dt>기준</dt><dd>협약이 실제로 얼마나 체결됐는지, 지원 제도가 시장 밖 점포까지 적용될 수 있는지처럼 담당 부서가 확인하고 답할 수 있는 질문을 던졌습니다.</dd>
+      </dl>
+      <div class="src">근거 <a href="https://www.sdmcouncil.go.kr/CLRecords/Files/FileAppendix/a9/A010469.pdf">2022 행정사무감사 자료 요구 목록 ↗</a><a href="https://clik.nanet.go.kr/minutes/viewer.do?DOCID=CLIKC1981393606873939&amp;collection=minutes">2025 예결특위 회의록 ↗</a></div>
+      <div class="callout"><b>롯데백화점에서는</b>임대차·상생·소상공인 지원처럼 점포와 협력사·입점업체에 닿는 현안에서, 자료 요구에 사실관계 중심으로 답하는 일</div>
+    </div>
+  </div>
+  <div class="foot"><span>주이삭 · 국회 대관</span><span>3 / 5</span></div>
+</section>
+
+<!-- PAGE 4 CASES 3-4 -->
+<section class="page">
+  <div class="kicker">CASES 3 – 4 · 법령과 예산</div>
+  <h2 class="title">법이 바뀌면 무엇을 고쳐야 하는가</h2>
+  <p class="lead">상위법이 바뀌면 그 아래 규정을 맞춰 고쳤고, 꼭 필요한 사업이 빠지면 근거와 규모를 들고 담당 부서를 설득했습니다. 법령 변화를 읽고 상대가 받아들일 수 있는 언어로 협의하는 일입니다.</p>
+
+  <div class="block">
+    <div class="bhead">
+      <div><div class="k">LEGISLATIVE ALIGNMENT · 2026</div><h3>상위법 개정에 맞춰 자치구 조례를 정비했습니다</h3><div class="s">서대문구 정보화 기본조례 전부개정조례안 대표발의</div></div>
+      <div class="q"><b class="num">원안가결</b><span>상임위 제안설명 · 본회의 의결</span></div>
+    </div>
+    <div class="bbody">
+      <div class="flow"><span>상위법 개정 확인</span><span>정비 범위 검토</span><span>개정안 발의</span><span>상임위 제안설명</span><span>본회의 의결</span></div>
+      <dl class="sjr">
+        <dt>배경</dt><dd>국가정보화 기본법이 지능정보화 기본법으로 전부개정됐습니다.</dd>
+        <dt>한 일</dt><dd>서대문구 정보화 기본조례 전부개정안을 발의했습니다. 상임위원회에서 조례의 명칭을 바꾸고 서대문구의 지능정보화 추진에 필요한 사항을 규정하려는 취지를 직접 설명했습니다.</dd>
+        <dt>결과</dt><dd>본회의에서 원안가결됐습니다.</dd>
+      </dl>
+      <div class="notes"><p><b>입법 실적</b>8년간 조례안 46건을 대표발의했고, 그중 42건이 가결됐습니다.</p></div>
+      <div class="src">근거 <a href="https://clik.nanet.go.kr/minutes/viewer.do?DOCID=CLIKC1209017055776352&amp;collection=minutes">발의·제안설명 및 상임위 심사 회의록 ↗</a></div>
+      <div class="callout"><b>롯데백화점에서는</b>법 개정이 점포 운영과 거래 기준에 어떤 변경을 요구하는지 짚고, 담당 부서와 적용 범위를 검토하는 일</div>
+    </div>
+  </div>
+
+  <div class="block">
+    <div class="bhead">
+      <div><div class="k">BUDGET NEGOTIATION</div><h3>빠진 예산을 찾아 담당 부서와 협의했습니다</h3><div class="s">서대문구의회 · 본예산 심의 · 주민 정보화교육</div></div>
+      <div class="q"><b class="num">7,800만 원</b><span>협의한 규모 · 계수조정에 반영</span></div>
+    </div>
+    <div class="bbody">
+      <div class="flow"><span>누락 확인</span><span>필요성 제기</span><span>담당 공무원 협의</span><span>계수조정 반영</span></div>
+      <dl class="sjr">
+        <dt>상황</dt><dd>구청이 제출한 예산안에 주민 정보화교육 예산이 빠져 있었습니다.</dd>
+        <dt>접근</dt><dd>심의에서 필요성을 제기하고, 담당 공무원과 별도로 만나 적정 규모를 협의했습니다.</dd>
+        <dt>결과</dt><dd>협의한 7,800만 원을 계수조정에 반영했습니다.</dd>
+      </dl>
+      <div class="notes"><p><b>리스크 점검</b>학교체육시설 사용료 지원 조례를 발의한 뒤, 시설 개방 중 사고가 나면 누가 책임지는지, 지원이 실제 개방으로 이어지는지를 따졌습니다. 현장은 학교를 직접 찾아 확인했습니다.</p></div>
+      <div class="callout"><b>롯데백화점에서는</b>회사의 입장을 상대 기관이 받아들일 수 있는 근거와 규모로 정리해 설득하는 일</div>
+    </div>
+  </div>
+  <div class="foot"><span>주이삭 · 국회 대관</span><span>4 / 5</span></div>
+</section>
+
+<!-- PAGE 5 WHAT I WANT TO DO -->
+<section class="page">
+  <div class="kicker">AT LOTTE DEPARTMENT STORE</div>
+  <h2 class="title">롯데백화점에서 하고 싶은 일</h2>
+  <p class="lead">국회에서 국정감사 질의서 초안을 쓰고, 이후 8년간 지방의원으로 직접 자료를 요구하고 질의했습니다. 그 과정에서 같은 자료라도 무엇을 확인하려는지에 따라 뒤따르는 질문이 달라진다는 것을 배웠습니다. 이 경험으로 국회의 문제의식을 회사에 정확히 전하고, 기업의 현실을 국회에 설명하겠습니다.</p>
+
+  <div class="why"><span class="n">01</span><div><h4>입법 동향을 파악하고 회사의 의견을 전달하겠습니다</h4><p>정무위와 산자중기위를 중심으로 의원실 보좌진과 평소 소통하며 관심 현안과 입법 동향을 파악하겠습니다. 법안의 발의 배경과 정부·여야의 입장, 심사 전망과 회사에 미칠 영향을 정리해 보고하고, 유관부서의 의견을 모아 입법 논의 과정에 전달하겠습니다.</p></div></div>
+  <div class="why"><span class="n">02</span><div><h4>자료 요구의 배경과 뒤따를 질문까지 살피겠습니다</h4><p>자료 요구가 어떤 민원이나 문제의식에서 출발했는지부터 파악하겠습니다. 가령 입점업체 판매수수료 자료를 요청받으면, 수수료율의 변화를 보려는 것인지 입점업체가 실제로 부담하는 비용을 보려는 것인지 살피고, 유관부서와 사실관계를 맞춰 후속 질의까지 준비하겠습니다.</p></div></div>
+  <div class="why"><span class="n">03</span><div><h4>국정감사는 평소부터 준비하겠습니다</h4><p>협력사·입점업체의 민원, 언론 보도, 공정위 조사와 국회 자료 요구에서 반복되는 쟁점을 관리하겠습니다. 국정감사 질의나 증인 신청으로 이어질 수 있는 사안은 예상 질의와 답변, 사실관계, 개선이 필요한 사항을 미리 정리해 경영진에 보고하겠습니다.</p></div></div>
+
+  <h3 class="sub">입사 후 먼저 살펴볼 현안</h3>
+  <div class="issues">
+    <div class="issue"><div class="k">LEGISLATION</div><h4>대규모유통업법 대금 지급기한 단축</h4><p>2027년 10월 14일 시행을 앞두고 특약매입(40일→20일)과 직매입(60일→35일) 지급기한 변경에 따른 하위법령 정비 동향을 살피겠습니다. 거래 유형별 지급 현황과 파트너사 대금 조기 지급 같은 기존 상생제도를 함께 점검하겠습니다.</p></div>
+    <div class="issue"><div class="k">FAIR TRADE</div><h4>판매수수료와 판매촉진비용 분담</h4><p>공정위의 유통거래 실태조사와 국회 질의 사례를 바탕으로 판매수수료와 할인행사 비용 분담(대규모유통업법 제11조)을 둘러싼 쟁점을 정리하겠습니다. 실제 거래 조건과 입점업체의 부담을 확인해 국회 설명에 활용하겠습니다.</p></div>
+  </div>
+
+  <h3 class="sub">경력 한눈에</h3>
+  <div class="tl">
+    <div><span>2026.08 – 현재</span><span><b>(재)개혁연구원 부원장</b>여론조사 설계·분석, 보도자료 초안, 회계책임자(예산 집행·수입·지출 관리)</span></div>
+    <div><span>2018.07 – 2026.06</span><span><b>서울특별시 서대문구의회 제8·9대 의원</b>조례 발의, 본예산·추경·결산 심의, 행정사무감사, 지역 사업자·주민 민원 협의</span></div>
+    <div><span>2016.06 – 2018.06</span><span><b>국민의당·바른미래당 중앙당 공보실 간사</b>보도 모니터링·보고, 공식 입장 배포, 2017년 대선 기자단 운영</span></div>
+    <div><span>2015 – 2016</span><span><b>유은혜 국회의원실 입법보조원·회관인턴</b>국정감사 질의서 초안, 교사 설문 SPSS 분석, 예산안 질의 준비 지원</span></div>
+  </div>
+  <dl class="refs" style="margin-top:6mm">
+    <dt>자격</dt><dd>사회조사분석사 2급 · 사무자동화산업기사 · 소방안전관리자 2급</dd>
+    <dt>연락처</dt><dd>010-3230-4504 · isaactic.lab@gmail.com</dd>
+  </dl>
+  <div class="foot"><span>주이삭 · 국회 대관</span><span>5 / 5</span></div>
+</section>
+</body></html>
